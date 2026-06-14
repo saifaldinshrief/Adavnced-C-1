@@ -344,6 +344,7 @@ namespace GenericsQuestions
 
                 Console.WriteLine(cache.Get(1));
                 Console.WriteLine(cache.Contains(1));
+
             }
         }
     }
